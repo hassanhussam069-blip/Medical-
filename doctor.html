@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>- Medical </title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>medical</span>
+            </div>
+            <nav>
+                <a href="#home">الرئيسية</a>
+                <a href="#doctors">الأطباء</a>
+                <a href="#specialties">التخصصات</a>
+                <a href="#hospitals">المستشفيات</a>
+                <a href="#contact">اتصل بنا</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-login">تسجيل دخول</button>
+                <button class="btn-signup">حساب جديد</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>احجز موعد مع أفضل الأطباء</h1>
+            <p>ابحث عن طبيب واحجز موعدك الآن بسهولة وأمان</p>
+
+            <div class="search-box">
+                <div class="search-inputs">
+                    <select id="specialty">
+                        <option value="">اختر التخصص</option>
+                        <option value="cardiology">أمراض القلب</option>
+                        <option value="dermatology">الجلدية</option>
+                        <option value="orthopedics">العظام</option>
+                        <option value="pediatrics">الأطفال</option>
+                        <option value="neurology">الأعصاب</option>
+                        <option value="ophthalmology">العيون</option>
+                        <option value="dentistry">الأسنان</option>
+                        <option value="general">الطب العام</option>
+                    </select>
+                    <select id="city">
+                        <option value="">اختر المدينة</option>
+                        <option value="cairo">القاهرة</option>
+                        <option value="alex">الإسكندرية</option>
+                        <option value="giza">الجيزة</option>
+                    </select>
+                    <input type="text" placeholder="ابحث باسم الطبيب أو المستشفى">
+                    <button class="search-btn"><i class="fas fa-search"></i> بحث</button>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number">+5000</span>
+                    <span class="stat-label">طبيب</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+200</span>
+                    <span class="stat-label">مستشفى</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">+100k</span>
+                    <span class="stat-label">موعد</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="specialties">
+        <div class="container">
+            <h2 class="section-title">تصفح حسب التخصص</h2>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>أمراض القلب</h3>
+                    <span>120 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-user-md"></i>
+                    <h3>الطب العام</h3>
+                    <span>200 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>العظام</h3>
+                    <span>80 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>الأطفال</h3>
+                    <span>90 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>الأعصاب</h3>
+                    <span>45 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>العيون</h3>
+                    <span>60 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-tooth"></i>
+                    <h3>الأسنان</h3>
+                    <span>150 طبيب</span>
+                </div>
+                <div class="specialty-card">
+                    <i class="fas fa-skin"></i>
+                    <h3>الجلدية</h3>
+                    <span>70 طبيب</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top Doctors Section -->
+    <section class="top-doctors" id="doctors">
+        <div class="container">
+            <h2 class="section-title">أفضل الأطباء</h2>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-img">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>د. أحمد محمد</h3>
+                        <p class="specialty">أستاذ أمراض القلب</p>
+                        <p class="hospital">مستشفى السلام</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">300 ج.م</span>
+                            <span class="new-price">250 ج.م</span>
+                        </div>
+                        <button class="btn-book">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>د. خالد عمر</h3>
+                        <p class="specialty">استشاري العظام</p>
+                        <p class="hospital">مستشفى الأنهار</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">300 ج.م</span>
+                            <span class="new-price">250 ج.م</span>
+                        </div>
+                        <button class="btn-book">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>د. فادي عمر</h3>
+                        <p class="specialty">استشاري العقم</p>
+                        <p class="hospital">مستشفى حلوان </p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+
+                        <div class="price">
+                            <span class="old-price">400 ج.م</span>
+                            <span class="new-price">350 ج.م</span>
+                        </div>
+                        <button class="btn-book">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>د. نور الدين</h3>
+                        <p class="specialty">أخصائي الأطفال</p>
+                        <p class="hospital">مستشفى الحياة</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">200 ج.م</span>
+                            <span class="new-price">150 ج.م</span>
+                        </div>
+                        <button class="btn-book">احجز الآن</button>
+                    </div>
+                </div>
+
+                <div class="doctor-card">
+                    <div class="doctor-img">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>د. سارة علي</h3>
+                        <p class="specialty">أخصائية الجلدية</p>
+                        <p class="hospital">مستشفى الصحة</p>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <div class="price">
+                            <span class="old-price">250 ج.م</span>
+                            <span class="new-price">200 ج.م</span>
+                        </div>
+                        <button class="btn-book">احجز الآن</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hospitals Section -->
+    <section class="hospitals" id="hospitals">
+        <div class="container">
+            <h2 class="section-title">المستشفيات وال clinics</h2>
+            <div class="hospitals-grid">
+                <div class="hospital-card">
+                    <div class="hospital-img">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="hospital-info">
+                        <h3>مستشفى السلام الدولي</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> القاهرة، مدينة نصر</p>
+                        <p><i class="fas fa-phone"></i> 0123456789</p>
+                        <div class="hospital-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                        <button class="btn-view">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="hospital-card">
+                    <div class="hospital-img">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="hospital-info">
+                        <h3>مستشفى الأنهار</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> الإسكندرية، سموحة</p>
+                        <p><i class="fas fa-phone"></i> 0112345678</p>
+                        <div class="hospital-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                        </div>
+                        <button class="btn-view">عرض التفاصيل</button>
+                    </div>
+                </div>
+
+                <div class="hospital-card">
+                    <div class="hospital-img">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <div class="hospital-info">
+                        <h3>مستشفى الحياة</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> الجيزة، الدقي</p>
+                        <p><i class="fas fa-phone"></i> 0109876543</p>
+                        <div class="hospital-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                        </div>
+                        <button class="btn-view">عرض التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">كيفية الحجز</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>ابحث عن طبيب</h3>
+                    <p>ابحث by التخصص أو اسم الطبيب</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>اختر الموعد</h3>
+                    <p>اختر الموعد المناسب لك</p>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>تأكيد الحجز</h3>
+                    <p>احجز واحصل على تأكيد فوري</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>طبيبي</span>
+                    </div>
+                    <p>منصة حجز المواعيد الطبية الأولى في مصر</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#">عن المنصة</a></li>
+                        <li><a href="#">الأطباء</a></li>
+                        <li><a href="#">المستشفيات</a></li>
+                        <li><a href="#">المدن</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>الدعم</h4>
+                    <ul>
+                        <li><a href="#">مساعدة</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                        <li><a href="#">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <p><i class="fas fa-phone"></i> 15000</p>
+                    <p><i class="fas fa-envelope"></i> info@tabibi.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> القاهرة، مصر</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 طبيبي. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
